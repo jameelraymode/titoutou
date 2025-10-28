@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Mauritius Stray Dogs | Ti TouTou NGO Sterilization Program</title>
+  <meta name="description" content="Join Ti TouTou NGO in helping 300,000+ stray dogs in Mauritius. Support our sterilization programs, donate $5 for 1 meal, and be part of the solution to end animal suffering.">
+  <meta name="keywords" content="Mauritius stray dogs, animal welfare NGO, dog sterilization, pet rescue, animal donation, Ti TouTou NGO">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Help Mauritius Stray Dogs | Ti TouTou NGO Sterilization Program">
+  <meta property="og:description" content="Join Ti TouTou NGO in helping 300,000+ stray dogs in Mauritius. Support our sterilization programs and be part of the solution.">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.12.0/cdn/themes/light.css" />
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.12.0/cdn/shoelace-autoloader.js"></script>
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="public/favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <h2>Ti TouTou NGO</h2>
+      </div>
+      
+      <sl-drawer label="Navigation Menu" class="drawer-overview" id="mobile-menu">
+        <sl-menu style="width: 200px;">
+          <sl-menu-item value="home">Home</sl-menu-item>
+          <sl-menu-item value="about">About Us</sl-menu-item>
+          <sl-menu-item value="statistics">Statistics</sl-menu-item>
+          <sl-menu-item value="gallery">Gallery</sl-menu-item>
+          <sl-menu-item value="donate">Donate</sl-menu-item>
+          <sl-menu-item value="contact">Contact</sl-menu-item>
+        </sl-menu>
+      </sl-drawer>
+      
+      <sl-button variant="text" class="mobile-menu-btn" id="mobile-menu-btn">
+        <sl-icon name="list"></sl-icon>
+      </sl-button>
+      
+      <div class="nav-links">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#statistics" class="nav-link">Statistics</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#donate" class="nav-link">Donate</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content fade-in">
+        <h1 class="hero-title slide-up">
+          Understanding & Helping <span class="accent">Mauritius' Stray Dogs</span>
+        </h1>
+        <div class="hero-line expand"></div>
+        
+        <!-- Animated SVG Icon -->
+        <div class="hero-svg-container">
+          <svg class="hero-svg" width="100" height="100" viewBox="0 0 100 100">
+            <circle class="svg-circle" cx="50" cy="50" r="30" fill="none" stroke="#e6d5c7" stroke-width="3"/>
+            <path class="svg-paw" d="M45,35 Q50,25 55,35 Q60,30 65,40 Q55,45 50,40 Q45,45 35,40 Q40,30 45,35 Z" fill="#e6d5c7"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Challenge Section -->
+    <section id="about" class="challenge-section section">
+      <div class="container">
+        <div class="challenge-content">
+          <div class="challenge-text slide-left">
+            <h2 class="section-title">The Challenge We Face</h2>
+            <p class="body-text">
+              Every day, thousands of stray dogs roam the streets of Mauritius, struggling to survive. These intelligent, loyal animals face hunger, disease, and abandonment through no fault of their own. The situation demands our immediate attention and compassionate action.
+            </p>
+            <p class="body-text">
+              Through education, sterilization programs, and community support, we can create lasting change for these vulnerable animals while building a more humane society for all.
+            </p>
+          </div>
+          <div class="challenge-image slide-right">
+            <img src="assets/images/img_img_320x576.png" alt="Stray dog in Mauritius needing help and care">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="statistics" class="stats-section section">
+      <div class="container">
+        <h2 class="section-title fade-in">The Numbers Tell the Story</h2>
+        <div class="grid-stats">
+          <div class="stats-card fade-in" style="animation-delay: 0.1s;">
+            <div class="stats-number counter" data-count="300000">0</div>
+            <div class="stats-label">Estimated Stray Dogs</div>
+            <div class="stats-subtitle">2025 Population</div>
+          </div>
+          <div class="stats-card brown fade-in" style="animation-delay: 0.2s;">
+            <div class="stats-number counter" data-count="246000">0</div>
+            <div class="stats-label">Owned Dogs</div>
+            <div class="stats-subtitle">2013 Survey</div>
+          </div>
+          <div class="stats-card light-brown fade-in" style="animation-delay: 0.3s;">
+            <div class="stats-number counter" data-count="57000">0</div>
+            <div class="stats-label">Roaming Dogs</div>
+            <div class="stats-subtitle">2013 Survey</div>
+          </div>
+          <div class="stats-card tan fade-in" style="animation-delay: 0.4s;">
+            <div class="stats-number">23-25%</div>
+            <div class="stats-label">Roaming Portion</div>
+            <div class="stats-subtitle">Of Total Population</div>
+          </div>
+        </div>
+        
+        <div class="grid-cards" style="margin-top: 48px;">
+          <div class="data-card slide-left">
+            <h3 class="subsection-title">Sterilization Rate Crisis</h3>
+            <div class="progress-container">
+              <div class="progress-number">30%</div>
+              <div class="progress-text">
+                <div class="progress-label">Current Rate (2013)</div>
+                <div class="progress-bar">
+                  <div class="progress-fill" data-width="30"></div>
+                </div>
+              </div>
+            </div>
+            <p class="body-text">
+              <strong>Critical Gap:</strong> We need 65-70% sterilization rate to reduce population effectively.
+            </p>
+          </div>
+          
+          <div class="data-card slide-right">
+            <h3 class="subsection-title">Population Distribution</h3>
+            <div class="chart-container">
+              <img src="assets/images/img_group.svg" alt="Population distribution chart showing owned vs roaming dogs">
+              <div class="chart-labels">
+                <div>Owned: 68.9%</div>
+                <div>Roaming: 16.0%</div>
+                <div>Estimated Increase: 15.1%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-section section">
+      <div class="container">
+        <h2 class="section-title fade-in">Our Work in Pictures</h2>
+        
+        <sl-carousel class="gallery-carousel" pagination navigation mouse-dragging loop>
+          <sl-carousel-item>
+            <div class="gallery-slide">
+              <img src="assets/images/img_img_256x372.png" alt="Rescued stray dog Max in his new loving home" class="gallery-image">
+              <div class="gallery-caption">
+                <h3>Max's Transformation</h3>
+                <p>From street dog to beloved family member</p>
+              </div>
+            </div>
+          </sl-carousel-item>
+          
+          <sl-carousel-item>
+            <div class="gallery-slide">
+              <img src="assets/images/img_img_1.png" alt="Luna receiving medical care at our clinic" class="gallery-image">
+              <div class="gallery-caption">
+                <h3>Medical Care Program</h3>
+                <p>Providing essential healthcare to stray dogs</p>
+              </div>
+            </div>
+          </sl-carousel-item>
+          
+          <sl-carousel-item>
+            <div class="gallery-slide">
+              <img src="assets/images/img_img_2.png" alt="Community feeding program in action" class="gallery-image">
+              <div class="gallery-caption">
+                <h3>Community Feeding</h3>
+                <p>Regular feeding programs across Mauritius</p>
+              </div>
+            </div>
+          </sl-carousel-item>
+          
+          <sl-carousel-item>
+            <div class="gallery-slide">
+              <img src="assets/images/img_img_320x576.png" alt="Sterilization surgery being performed" class="gallery-image">
+              <div class="gallery-caption">
+                <h3>Sterilization Program</h3>
+                <p>Preventing overpopulation through surgery</p>
+              </div>
+            </div>
+          </sl-carousel-item>
+          
+          <sl-carousel-item>
+            <div class="gallery-slide">
+              <img src="assets/images/img_img_384x576.png" alt="Happy dogs in our care facility" class="gallery-image">
+              <div class="gallery-caption">
+                <h3>Care Facility</h3>
+                <p>Safe haven for dogs awaiting adoption</p>
+              </div>
+            </div>
+          </sl-carousel-item>
+        </sl-carousel>
+        
+        <!-- Lightbox Gallery Grid -->
+        <div class="lightbox-gallery">
+          <h3 class="subsection-title">Click images to enlarge</h3>
+          <div class="gallery-grid">
+            <div class="gallery-item" data-image="assets/images/img_img_256x372.png" data-caption="Max's journey from street to home">
+              <img src="assets/images/img_img_256x372.png" alt="Max's rescue story">
+              <div class="gallery-overlay">
+                <span class="gallery-zoom">🔍</span>
+              </div>
+            </div>
+            
+            <div class="gallery-item" data-image="assets/images/img_img_1.png" data-caption="Luna receiving medical treatment">
+              <img src="assets/images/img_img_1.png" alt="Medical care for Luna">
+              <div class="gallery-overlay">
+                <span class="gallery-zoom">🔍</span>
+              </div>
+            </div>
+            
+            <div class="gallery-item" data-image="assets/images/img_img_2.png" data-caption="Community volunteers feeding stray dogs">
+              <img src="assets/images/img_img_2.png" alt="Community feeding program">
+              <div class="gallery-overlay">
+                <span class="gallery-zoom">🔍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div id="lightbox" class="lightbox">
+          <span class="lightbox-close">&times;</span>
+          <img id="lightbox-image" src="" alt="">
+          <div id="lightbox-caption"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sterilization Section -->
+    <section class="sterilization-section section">
+      <div class="container">
+        <div class="sterilization-content">
+          <div class="sterilization-text slide-left">
+            <h2 class="section-title light">The Power of Sterilization</h2>
+            <div class="sterilization-number pulse counter" data-count="18500">0</div>
+            <p class="body-text light sterilization-subtitle">
+              Dogs & Cats Sterilized by NGOs
+            </p>
+            <p class="body-text light sterilization-date">
+              (Up to September 2024)
+            </p>
+            
+            <h3 class="benefits-title">
+              Why Sterilization Works
+            </h3>
+            
+            <div class="benefit-item fade-in" style="animation-delay: 0.1s;">
+              <img src="assets/images/img_i.svg" alt="" class="benefit-icon">
+              <div>
+                <h4 class="benefit-title">Prevents Suffering</h4>
+                <p class="body-text light">
+                  Reduces the number of unwanted puppies born into harsh street conditions.
+                </p>
+              </div>
+            </div>
+            
+            <div class="benefit-item fade-in" style="animation-delay: 0.2s;">
+              <img src="assets/images/img_i_light_green_100.svg" alt="" class="benefit-icon">
+              <div>
+                <h4 class="benefit-title">Controls Population</h4>
+                <p class="body-text light">
+                  The only humane and effective long-term solution to overpopulation.
+                </p>
+              </div>
+            </div>
+            
+            <div class="benefit-item fade-in" style="animation-delay: 0.3s;">
+              <img src="assets/images/img_i_light_green_100_32x24.svg" alt="" class="benefit-icon">
+              <div>
+                <h4 class="benefit-title">Improves Health</h4>
+                <p class="body-text light">
+                  Reduces disease transmission and improves overall community health.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="sterilization-image slide-right">
+            <img src="assets/images/img_img_384x576.png" alt="Veterinary sterilization procedure helping stray dogs">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Understanding Data Section -->
+    <section class="understanding-section section">
+      <div class="container">
+        <h2 class="section-title fade-in">Understanding Our Data</h2>
+        <div class="data-card slide-up">
+          <h3 class="subsection-title">Caveats, Discrepancies & Data Gaps</h3>
+          <div class="grid-cards">
+            <div>
+              <div class="data-item fade-in" style="animation-delay: 0.1s;">
+                <img src="assets/images/img_i_lime_900.svg" alt="" class="data-icon">
+                <div>
+                  <h4 class="data-title">Estimates vs. Surveys</h4>
+                  <p class="data-text">
+                    Current figures are estimates based on limited 2013 survey data.
+                  </p>
+                </div>
+              </div>
+              
+              <div class="data-item fade-in" style="animation-delay: 0.2s;">
+                <img src="assets/images/img_i_lime_900_28x20.svg" alt="" class="data-icon">
+                <div>
+                  <h4 class="data-title">Defining 'Stray'</h4>
+                  <p class="data-text">
+                    Categories overlap: owned but roaming, semi-owned, truly stray.
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            <div>
+              <div class="data-item fade-in" style="animation-delay: 0.3s;">
+                <img src="assets/images/img_i_28x20.svg" alt="" class="data-icon">
+                <div>
+                  <h4 class="data-title">Regional Variations</h4>
+                  <p class="data-text">
+                    Population density varies significantly across districts.
+                  </p>
+                </div>
+              </div>
+              
+              <div class="data-item fade-in" style="animation-delay: 0.4s;">
+                <img src="assets/images/img_i_1.svg" alt="" class="data-icon">
+                <div>
+                  <h4 class="data-title">Health Data Gaps</h4>
+                  <p class="data-text">
+                    Limited information on disease prevalence and mortality rates.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Root Causes Section -->
+    <section class="causes-section section">
+      <div class="container">
+        <h2 class="section-title light fade-in">Root Causes of the Crisis</h2>
+        <div class="grid-cards">
+          <div class="cause-card slide-left hover-card">
+            <img src="assets/images/img_i_gray_900.svg" alt="Abandonment icon" class="cause-icon bounce">
+            <h3 class="subsection-title">Abandonment</h3>
+            <p class="cause-text">
+              Economic hardship, housing changes, and lack of awareness lead to pets being abandoned. These former pets struggle to survive on streets they were never meant to navigate alone.
+            </p>
+          </div>
+          
+          <div class="cause-card slide-right hover-card">
+            <img src="assets/images/img_i_gray_900_72x74.svg" alt="Irresponsible ownership icon" class="cause-icon bounce">
+            <h3 class="subsection-title">Irresponsible Ownership</h3>
+            <p class="cause-text">
+              Failure to sterilize pets, inadequate containment, and lack of proper care contribute to the growing population of street dogs and their offspring.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section id="donate" class="donation-section section">
+      <div class="container">
+        <h2 class="donation-title fade-in">Be Part of the Solution</h2>
+        <div class="donation-formula pulse">
+          Donate <span class="highlight">$5</span> = <span class="highlight">1 Meal</span>
+        </div>
+        <p class="body-text light donation-description">
+          Your contribution directly feeds hungry dogs, funds sterilization programs, and provides medical care to those who need it most.
+        </p>
+        <button class="donate-btn bounce-hover" id="donateBtn">DONATE NOW</button>
+        
+        <!-- Donation Impact Counter -->
+        <div class="donation-impact">
+          <div class="impact-counter">
+            <span class="impact-number counter" data-count="1247">0</span>
+            <span class="impact-label">Dogs Fed This Month</span>
+          </div>
+          <div class="impact-counter">
+            <span class="impact-number counter" data-count="89">0</span>
+            <span class="impact-label">Surgeries Completed</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Success Stories Section -->
+    <section class="success-section section">
+      <div class="container">
+        <h2 class="section-title fade-in">Success Stories</h2>
+        <div class="grid-cards">
+          <article class="story-card hover-card slide-up" style="animation-delay: 0.1s;">
+            <img src="assets/images/img_img_256x372.png" alt="Max, a rescued stray dog now in a loving home" class="story-image">
+            <div class="story-content">
+              <h3 class="story-title">Max's New Beginning</h3>
+              <p class="story-text">
+                "From the streets to a loving home, Max now enjoys daily walks and endless belly rubs. His transformation shows what's possible with care and compassion."
+              </p>
+            </div>
+          </article>
+          
+          <article class="story-card hover-card slide-up" style="animation-delay: 0.2s;">
+            <img src="assets/images/img_img_1.png" alt="Luna, a formerly fearful dog now happy with her adopted family" class="story-image">
+            <div class="story-content">
+              <h3 class="story-title">Luna's Forever Family</h3>
+              <p class="story-text">
+                "Once fearful and malnourished, Luna now brings joy to her adopted family. She's proof that every dog deserves a second chance at happiness."
+              </p>
+            </div>
+          </article>
+          
+          <article class="story-card hover-card slide-up" style="animation-delay: 0.3s;">
+            <img src="assets/images/img_img_2.png" alt="Bella, a community dog living safely through sterilization program" class="story-image">
+            <div class="story-content">
+              <h3 class="story-title">Community Care</h3>
+              <p class="story-text">
+                "Through our sterilization program, Bella now lives safely in her neighborhood, well-fed and healthy, proving community-based solutions work."
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <h2 class="footer-title fade-in">Ti TouTou NGO</h2>
+      <div class="social-icons">
+        <img src="assets/images/img_frame.svg" alt="Facebook" class="social-icon hover-bounce">
+        <img src="assets/images/img_frame_light_green_50.svg" alt="Instagram" class="social-icon hover-bounce">
+      </div>
+      <div class="contact-info fade-in">
+        <p class="contact-text">Contact us:</p>
+        <p class="contact-email">info@titoutou.org</p>
+        <p class="contact-phone">+230 123 4567</p>
+      </div>
+      <p class="copyright fade-in">
+        © 2024 Ti TouTou NGO. All rights reserved. | Dedicated to improving the lives of Mauritius' stray dogs.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" title="Back to top">↑</button>
+
+  <script src="java.js"></script>
+</body>
+</html>
